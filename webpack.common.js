@@ -54,9 +54,6 @@ module.exports = {
           }
         },
         {
-          loader: 'elm-hot-webpack-loader'
-        },
-        {
           loader: require.resolve('elm-webpack-loader')
         }
       ]
